@@ -17,12 +17,10 @@ A SaaS platform that lets café owners run day-to-day operations — table sessi
 
 ## At a glance
 
-- **In production:** running daily at a café, on Android, Windows and the web. Try the web app: [rovira.dev/cafe-app](https://rovira.dev/cafe-app/)
-- **Backend:** 134 API endpoints in 22 controllers, 48 entities, 47 permission codes, about 14.5k lines of C#
-- **Client:** one Flutter codebase, about 40.7k lines of Dart, offline-first
-- **Delivery:** a version tag builds the Android APK and the Windows app and deploys the web app (GitHub Actions)
-
-Screenshots from a demo café with made-up data are being prepared. They will be added here, never with real customer data.
+- **Live at a café**, used every day on Android, Windows and the web
+- **Try the web app:** [rovira.dev/cafe-app](https://rovira.dev/cafe-app/)
+- **Built with** Flutter (one codebase, offline-first) and ASP.NET Core 8 with SQL Server
+- **Released with GitHub Actions:** a version tag builds the Android APK and the Windows app and deploys the web app
 
 ---
 
