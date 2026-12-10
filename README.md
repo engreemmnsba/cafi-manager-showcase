@@ -15,17 +15,12 @@ A SaaS platform that lets café owners run day-to-day operations — table sessi
 
 ---
 
-## Screenshots
+## At a glance
 
-> Screenshots are captured from a demo café with fake data.
-
-| Dashboard | Sessions | Customers |
-|---|---|---|
-| ![Dashboard](docs/screenshots/dashboard.png) | ![Sessions](docs/screenshots/sessions.png) | ![Customers](docs/screenshots/customers.png) |
-
-| Inventory | Reports | Roles & permissions |
-|---|---|---|
-| ![Inventory](docs/screenshots/inventory.png) | ![Reports](docs/screenshots/reports.png) | ![Roles](docs/screenshots/roles-permissions.png) |
+- **Live at a café**, used every day on Android, Windows and the web
+- **Try the web app:** [rovira.dev/cafe-app](https://rovira.dev/cafe-app/) (demo account on request)
+- **Built with** Flutter (one codebase, offline-first) and ASP.NET Core 8 with SQL Server
+- **Released with GitHub Actions:** a version tag builds the Android APK and the Windows app and deploys the web app
 
 ---
 
@@ -53,6 +48,7 @@ A SaaS platform that lets café owners run day-to-day operations — table sessi
 | Backend | ASP.NET Core 8 Web API, EF Core 8 (SQL Server), FluentValidation, JWT Bearer, Google.Apis.Auth, BCrypt.Net, Swagger |
 | Client | Flutter (Android, Windows, Web), Riverpod, Dio, sembast (local DB), flutter_secure_storage |
 | Tests | xUnit |
+| CI/CD | GitHub Actions: tag → Android APK + Windows build + web deploy |
 | Hosting | Linux (systemd service) behind Nginx, SQL Server |
 
 ---
@@ -116,7 +112,7 @@ flowchart LR
 - **Public sample:** [`samples/01-permission-authorization/`](samples/01-permission-authorization/)
 
 ### 2. Tenant isolation by design
-- **Problem:** Many cafés share one database, and one café must never see another café's data.
+- **Problem:** The platform is designed so many cafés can share one database, and one café must never see another café's data.
 - **Decision:** Every business entity carries a `CafeId` foreign key, and uniqueness is scoped per café (for example, a unique index on `(CafeId, Email)` for users). Services resolve the café from the authenticated user on the server (`UserCafeProvider.cs`) and never accept a café ID from the client.
 - **Result:** Two cafés can have products, roles or users with the same names, and requests are always scoped to the caller's café.
 - **Files (private repo):** `AppDbContext.cs`, `UserCafeProvider.cs`
