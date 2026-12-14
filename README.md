@@ -2,6 +2,8 @@
 
 A SaaS platform that lets café owners run day-to-day operations — table sessions, customers, sales, inventory, staff and finances — from one app on Android, Windows and the web, with each café's data fully isolated from every other café.
 
+![Cafi: offline-first café management](docs/screenshots/cover.png)
+
 > **Full source code is private (commercial product) — available for review on request.**
 > This repository contains the documentation and selected code samples in [`samples/`](samples/).
 
@@ -19,8 +21,14 @@ A SaaS platform that lets café owners run day-to-day operations — table sessi
 
 - **Live at a café**, used every day on Android, Windows and the web
 - **Try the web app:** [rovira.dev/cafe-app](https://rovira.dev/cafe-app/) (demo account on request)
+- **Get it on Google Play:** [Cafi on Google Play](https://play.google.com/store/apps/details?id=com.cafemanagement.cafe_management_app)
 - **Built with** Flutter (one codebase, offline-first) and ASP.NET Core 8 with SQL Server
 - **Released with GitHub Actions:** a version tag builds the Android APK and the Windows app and deploys the web app
+
+<p>
+  <img src="docs/screenshots/dashboard.png" alt="Daily dashboard" width="260">
+  <img src="docs/screenshots/sessions.png" alt="Tables and sessions" width="260">
+</p>
 
 ---
 
